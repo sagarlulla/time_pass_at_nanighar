@@ -1,0 +1,15 @@
+{
+  "name": "blockchain",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Sagar Ladla (https://github.com/sagarladla)",
+  "license": "ISC",
+  "dependencies": {
+    "@tinyhttp/app": "^1.3.11",
+    "@tinyhttp/logger": "^1.3.0"
+  }
+}

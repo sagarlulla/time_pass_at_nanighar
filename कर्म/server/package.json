@@ -1,0 +1,24 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "आप अपने कर्म से दूर नहीं हो सकते।",
+  "main": "./src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node ./src/index.js",
+    "dev": "nodemon ./src/index.js"
+  },
+  "keywords": [
+    "कर्म_server",
+    "Karm_server",
+    "Karma_server"
+  ],
+  "author": "Sagar Ladla [https://github.com/sagarladla]",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^2.0.9"
+  },
+  "dependencies": {
+    "fastify": "^3.18.1"
+  }
+}
